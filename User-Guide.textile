@@ -1,10 +1,10 @@
-# Introduction
+#Introduction
 This chapter describes the user interface of _Risk Manager_. The user interface consists of the risk overview and reporting functionality.
 
-# Risk Overview Posture
+#Risk Overview Posture
 The risk overview is used to give an overview about risks. 
 
-## Risk Trends
+##Risk Trends
 The top part of the risk overview shows risk trends over the selected time range. 
 
 E.g. if the time-picker is set to "Last 24 hours", the increase/decrease of the count of risks compared to the previous 24 hours of the selected timerange is displayed. 
