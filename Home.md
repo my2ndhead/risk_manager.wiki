@@ -49,3 +49,6 @@ Mika Borner (mika.borner@gmail.com), Senior IT Consultant and Splunk Enthusiast 
 Simon Balz (simon@balz.me), Senior IT Consultant and Splunk Enthusiast since 2007
 Christoph Dittmann (mulibuflyingk@gmail.com)
 Harun Küssner (h.kuessner@posteo.de)
+
+#References
+[1] http://creativecommons.org/licenses/by-nc-sa/4.0/
