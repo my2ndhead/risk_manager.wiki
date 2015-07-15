@@ -26,3 +26,16 @@ Risk Manager brings:
 * Risk scores are accumulated to risk object
 * Data that is contributing to/(causing) risk events can be store into a KV Store collection for later analysis
 * Contributing data can optionally be encrypted with asymmetric encryption algorithms (public-key encryption). This needs the optional "Support Add-on for Hypercrypto" https://github.com/my2ndhead/SA-hypercrypto
+
+#Limitations and Known Issues
+* See issue for a complete list
+* risk_search dashboard: Detail drilldown for encrypted data should be disabled for non-encrypted data.
+
+#Roadmap
+* Better integration of SA-hypercrypto
+
+#Who are we?
+Mika Borner (mika.borner@gmail.com), Senior IT Consultant and Splunk Enthusiast since 2006
+Simon Balz (simon@balz.me), Senior IT Consultant and Splunk Enthusiast since 2007
+Christoph Dittmann (mulibuflyingk@gmail.com)
+Harun Küssner (h.kuessner@posteo.de)
