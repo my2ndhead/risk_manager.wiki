@@ -1,0 +1,37 @@
+# Introduction
+This chapter describes the user interface of _Risk Manager_. The user interface consists of the risk overview and reporting functionality.
+
+# Risk Overview Posture
+The risk overview is used to give an overview about risks. 
+
+![Incident Posture](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture.png)
+
+## Risk Trends
+The top part of the risk overview shows risk trends over the selected time range. 
+
+E.g. if the time-picker is set to "Last 24 hours", the increase/decrease of the count of risks compared to the previous 24 hours of the selected timerange is displayed. 
+
+An arrow shows if the trend is increasing or decreasing.
+
+## Risk Objects Top 10 
+The lower left section shows a table with the current top 10 risk objects with the highest score.
+
+## Risk Events Top 10 
+The lower right section shows a table  with the current top 10 risk object by risk event count
+
+## Drilldown
+By selecting a risk object in the top 10 tables a drilldown to the risk search form search will be executed.
+
+Drilldowns can be used to find information about risk events for a particular risk object. 
+
+# Reports 
+_Risk Manager_ contains a set of reports to get an overview about risk events over time and also for investigating risk events.
+
+## Risk Analyzer
+
+## Risk Search
+
+# Data Model
+_Risk Manager_ delivers its own datamodel `Risk Manager`. The data model objects can be directly accessed through the App's Pivot menu, by selection "All Risk Events"
+
+![Datamodel](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/data_model.png)
