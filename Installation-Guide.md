@@ -38,7 +38,7 @@ As described above, the App writes different data and uses the Splunk framework 
 
 # Deploy and configure
 In this chapter, we provide information how to install the Risk Manager App.
-Have a look at the [**Configuration Guide**](https://github.com/my2ndhead/risk_manager/wiki/Configuration-Guide) to learn how to get data into the Alert Manager.
+Have a look at the [**Configuration Guide**](https://github.com/my2ndhead/risk_manager/wiki/Configuration-Guide) to learn how to get data into the Risk Manager.
 
 ## Before you install
 1. Decide if you want to use _Risk Manager_'s default index **risks** or not
@@ -49,7 +49,7 @@ Have a look at the [**Configuration Guide**](https://github.com/my2ndhead/risk_m
 	<tr>
 		<td></td>
 		<td>Risk Manager</td>
-		<td>Technology Add-on for Alert Manager</td>
+		<td>Technology Add-on for Risk Manager</td>
 		<td>Optional: Supporting Add-on for Hypercrypto</td>
 	</tr>
     <tr>
@@ -67,7 +67,7 @@ Have a look at the [**Configuration Guide**](https://github.com/my2ndhead/risk_m
 </table>
 
 ## Install the Technology Add-on for Risk Manager
-As a first step is to download and install the Alert Manager add-on.
+As a first step is to download and install the Risk Manager add-on.
 The Add-on provides configuration for:
 - Index
 - Event breaking and timestamp recognition configuration for Risk Manager events
