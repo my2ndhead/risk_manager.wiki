@@ -139,7 +139,7 @@ For **Windows** systems:
 
 After finishing this step, you're ready to configure Splunk alerts to appear in _Risk Manager_. Please proceed to the [**Configuration Guide**](https://github.com/my2ndhead/risk_manager/wiki/Configuration-Guide) for further instructions.
 
-## (Optional:) Install the Suport Add-on for Hypercrypto
+## (Optional:) Install the Support Add-on for Hypercrypto
 If you decide to hash and encrypt risk event data, you need to download the Support Add-on. 
 
 The Add-on provides two custom commands for:
