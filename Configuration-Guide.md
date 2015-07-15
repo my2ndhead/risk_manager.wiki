@@ -2,7 +2,7 @@
 
 The _Risk Manager_-App's main purpose is to extend Splunk's core functionality with risk scoring.
 
-## Alert Manager core concepts 
+## Risk Manager core concepts 
 
 _Risk Manager_ is built on top of Splunk's core alerting functionality, utilizing its main functionality. _Risk Manager_ will analyze the search results of an alert and look for risk object, defined by the user. If a risk object has been found, the risk_object's name will be stored together with a risk score inside a KV store collection.
 
@@ -35,7 +35,7 @@ Note! If a alert returns more than one risk_object (e.g. rows) select per-result
 ![](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/search_settings.png)
 
 # Configure Incident Settings
-By default, the table shows all alerts that are managed by _Alert Manager_ (indicated by the _key column). Depending on the App context drop-down selection, alerts that are readable by the logged in user's role, are displayed. Unmanaged alerts do not yet have a _key set.  
+By default, the table shows all alerts that are managed by _Risk Manager_ (indicated by the _key column). Depending on the App context drop-down selection, alerts that are readable by the logged in user's role, are displayed. Unmanaged alerts do not yet have a _key set.  
 
 To configure an unmanaged alert to be managed, the App context where the alert resides in needs to be selected. All alerts in the app context will be displayed in the table. If there are alerts that, are superfluous, they can be deleted by right-clicking on the table and selecting _Remove row_.
 
