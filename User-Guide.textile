@@ -4,8 +4,6 @@ This chapter describes the user interface of _Risk Manager_. The user interface 
 # Risk Overview Posture
 The risk overview is used to give an overview about risks. 
 
-![Incident Posture](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_posture.png)
-
 ## Risk Trends
 The top part of the risk overview shows risk trends over the selected time range. 
 
@@ -28,10 +26,20 @@ Drilldowns can be used to find information about risk events for a particular ri
 _Risk Manager_ contains a set of reports to get an overview about risk events over time and also for investigating risk events.
 
 ## Risk Analyzer
+The risk analyzer dashboard shows risk events on timecharts. 
+The upper timechart shows risk score changes over time for risk objects.
+The lower timechart shows the number of risk events over time for risk objects. Search filter can be used to filter by risk object type, risk object, alert search and time.
+
+Clicking on a timechart series, will drilldown to the risk search form.
 
 ## Risk Search
+The risk search form can be used to investigate on risk events. Risk events can be filtered by risk object type, risk object, alert search and time.
+
+The first table shows all risk events found. A click on a row will run an in-page drilldown search and will, if available for this alert, display contributing data.
+
+If data has been encrypted using the SA-hypercrypto add-on, a further drilldown, will reveal the data in unencrypted format, if the user has the necessary permission and passwords for the private key.
+
+For more information about the encrypting data and pre-requisites see XYZ and Example Risk Searches.
 
 # Data Model
 _Risk Manager_ delivers its own datamodel `Risk Manager`. The data model objects can be directly accessed through the App's Pivot menu, by selection "All Risk Events"
-
-![Datamodel](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/data_model.png)
