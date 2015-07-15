@@ -138,3 +138,19 @@ For **Windows** systems:
 `mklink risk_handler.py ..\..\etc\apps\risk_manager\bin\risk_handler.py`
 
 After finishing this step, you're ready to configure Splunk alerts to appear in _Risk Manager_. Please proceed to the [**Configuration Guide**](https://github.com/my2ndhead/risk_manager/wiki/Configuration-Guide) for further instructions.
+
+## (Optional:) Install the Suport Add-on for Hypercrypto
+If you decide to hash and encrypt risk event data, you need to download the Support Add-on. 
+
+The Add-on provides two custom commands for:
+- Hashing fields (such as usernames)
+- Encrypting fields using public-key encryption
+- Key password management
+
+For detailed information, see https://github.com/my2ndhead/SA-hypercrypto/wiki
+
+1. Download the [latest](https://github.com/my2ndhead/SA-hypercrypto/archive/master.zip) add-on
+2. Unpack and upload the add-on according to the [**Deployment Matrix**](https://github.com/ym2ndhead/risk_manager/wiki/Installation-Guide#deployment-matrix)
+3. **IMPORTANT:** Make sure, the App's folder name in $SPLUNK_HOME/etc/apps is **SA-hypercrypto** (Downloading apps from git and uploading them to Splunk will result in wrong folder names)
+4. Configure the Add-on (https://github.com/my2ndhead/SA-hypercrypto/wiki)
+5. Restart Splunk
