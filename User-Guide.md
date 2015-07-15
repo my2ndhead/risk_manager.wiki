@@ -39,7 +39,7 @@ The first table shows all risk events found. A click on a row will run an in-pag
 
 If data has been encrypted using the SA-hypercrypto add-on, a further drilldown, will reveal the data in unencrypted format, if the user has the necessary permission and passwords for the private key.
 
-For more information about the encrypting data and pre-requisites see XYZ and Example Risk Searches.
+For more information about encrypting data and pre-requisites see XYZ and Example Risk Searches.
 
 # Data Model
 _Risk Manager_ delivers its own datamodel `Risk Manager`. The data model objects can be directly accessed through the App's Pivot menu, by selection "All Risk Events"
