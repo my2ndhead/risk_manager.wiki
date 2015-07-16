@@ -12,6 +12,8 @@ Line 2: If collecting contributing data, it is recommended to select the columns
 
 #Hashed and Encrypted Risk Search
 
+For sensitive data, _Risk Manager_ allows the hashing and encryption of data. risk_objects values should typically be hashed and not encrypted. The hash algorithm will always return the same hash values for the same risk_object. This is needed for _Risk Manager_ to assign the score to the correct risk object.
+
 `Line 1: index=_audit sourcetype=audittrail user=* `
 
 `Line 2: | eval user_hash=user `
