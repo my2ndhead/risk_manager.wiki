@@ -7,6 +7,7 @@ A simple risk search for scoring users, can be as easy as:
 `Line 2: | table _time, user_hash, user, action _raw`
 
 Line 1: Search for risk events
+
 Line 2: If collecting contributing data, it is recommended to select the columns to be stored.
 
 #Hashed and Encrypted Risk Search
@@ -24,8 +25,13 @@ Line 2: If collecting contributing data, it is recommended to select the columns
 `Line 6: | table _time, user_hash, user, _raw, decrypt_command`
 
 Line 1: Search for risk events
+
 Line 2: Make a copy of the risk object field for hashing
+
 Line 3: Hash the user_hash field
+
 Line 4: Encrypt fields that contain sensitive information
+
 Line 5: For drilldowns in the risk search dashboard, information is needed, how to decrypt the content. The decrypt command is written into the field "decrypt_command"
+
 Line 6: Select columns to collect. Do not forget the decrypt command
