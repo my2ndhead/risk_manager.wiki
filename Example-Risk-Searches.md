@@ -2,20 +2,26 @@
 
 A simple risk search for scoring users, can be as easy as:
 
-`1 index=_audit sourcetype=audittrail user=*`
-`2 | table _time, user_hash, user, action _raw`
+`Line 1: index=_audit sourcetype=audittrail user=*`
+
+`Line 2: | table _time, user_hash, user, action _raw`
 
 Line 1: Search for risk events
 Line 2: If collecting contributing data, it is recommended to select the columns to be stored.
 
 #Hashed and Encrypted Risk Search
 
-`1 index=_audit sourcetype=audittrail user=* `
-`2 | eval user_hash=user `
-`3 | hash algorithm=sha256 user_hash `
-`4 | crypt mode=e key=/opt/splunk/etc/apps/SA-hypercrypto/lib/public.pem user _raw `
-`5 | eval decrypt_command="crypt mode=d key=/opt/splunk/etc/apps/SA-hypercrypto/lib/private.pem user _raw" `
-`6 | table _time, user_hash, user, _raw, decrypt_command`
+`Line 1: index=_audit sourcetype=audittrail user=* `
+
+`Line 2: | eval user_hash=user `
+
+`Line 3: | hash algorithm=sha256 user_hash `
+
+`Line 4: | crypt mode=e key=/opt/splunk/etc/apps/SA-hypercrypto/lib/public.pem user _raw `
+
+`Line 5: | eval decrypt_command="crypt mode=d key=/opt/splunk/etc/apps/SA-hypercrypto/lib/private.pem user _raw" `
+
+`Line 6: | table _time, user_hash, user, _raw, decrypt_command`
 
 Line 1: Search for risk events
 Line 2: Make a copy of the risk object field for hashing
