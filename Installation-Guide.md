@@ -50,7 +50,7 @@ Have a look at the [**Configuration Guide**](https://github.com/my2ndhead/risk_m
 		<td></td>
 		<td>Risk Manager</td>
 		<td>Technology Add-on for Risk Manager</td>
-		<td>Optional: Supporting Add-on for Hypercrypto</td>
+		<td>(Optional:) Supporting Add-on for Hypercrypto</td>
 	</tr>
     <tr>
         <td>Search Head</td>
