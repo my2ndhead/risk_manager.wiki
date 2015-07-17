@@ -147,7 +147,7 @@ The Add-on provides two custom commands for:
 - Encrypting fields using public-key encryption
 - Key password management
 
-For detailed information, see https://github.com/my2ndhead/SA-hypercrypto/wiki
+For detailed information, see https://github.com/my2ndhead/SA-hypercrypto
 
 1. Download the [latest](https://github.com/my2ndhead/SA-hypercrypto/archive/master.zip) add-on
 2. Unpack and upload the add-on according to the [**Deployment Matrix**](https://github.com/ym2ndhead/risk_manager/wiki/Installation-Guide#deployment-matrix)
