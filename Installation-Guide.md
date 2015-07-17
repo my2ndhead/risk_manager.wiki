@@ -152,5 +152,5 @@ For detailed information, see https://github.com/my2ndhead/SA-hypercrypto
 1. Download the [latest](https://github.com/my2ndhead/SA-hypercrypto/archive/master.zip) add-on
 2. Unpack and upload the add-on according to the [**Deployment Matrix**](https://github.com/ym2ndhead/risk_manager/wiki/Installation-Guide#deployment-matrix)
 3. **IMPORTANT:** Make sure, the App's folder name in $SPLUNK_HOME/etc/apps is **SA-hypercrypto** (Downloading apps from git and uploading them to Splunk will result in wrong folder names)
-4. Configure the Add-on (https://github.com/my2ndhead/SA-hypercrypto/wiki)
+4. Configure the Add-on (https://github.com/my2ndhead/SA-hypercrypto)
 5. Restart Splunk
