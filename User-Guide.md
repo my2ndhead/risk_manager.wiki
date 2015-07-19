@@ -31,10 +31,14 @@ The risk analyzer dashboard shows risk events on timecharts.
 The upper timechart shows risk score changes over time for risk objects.
 The lower timechart shows the number of risk events over time for risk objects. Search filter can be used to filter by risk object type, risk object, alert search and time.
 
+![Risk Analyzer Screenshot](https://github.com/my2ndhead/risk_manager/blob/gh-pages/images/wiki/risk_analyzer.png)
+
 Clicking on a timechart series, will drilldown to the risk search form.
 
 ## Risk Search
 The risk search form can be used to investigate on risk events. Risk events can be filtered by risk object type, risk object, alert search and time.
+
+![Risk Search Screenshot](https://github.com/my2ndhead/risk_manager/blob/gh-pages/images/wiki/risk_search.png)
 
 The first table shows all risk events found. A click on a row will run an in-page drilldown search and will, if available for this alert, display contributing data.
 
