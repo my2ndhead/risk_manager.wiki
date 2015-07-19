@@ -3,6 +3,7 @@ This chapter describes the user interface of _Risk Manager_. The user interface 
 
 #Risk Overview Posture
 The risk overview is used to give an overview about risks. 
+![Risk Overview Screenshot](https://github.com/my2ndhead/risk_manager/blob/gh-pages/images/wiki/risk_overview.png)
 
 ##Risk Trends
 The top part of the risk overview shows risk trends over the selected time range. 
