@@ -32,8 +32,6 @@ The alert has to be run by a user with the risk_manager role. This is needed for
 
 Note! If a alert returns more than one risk_object (e.g. rows) select per-result alerting, otherwise only the first risk object will be scored.
 
-![](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/search_settings.png)
-
 # Configure Risk Settings
 By default, the table shows all alerts that are managed by _Risk Manager_ (indicated by the _key column). Depending on the App context drop-down selection, alerts that are readable by the logged in user's role, are displayed. Unmanaged alerts do not yet have a _key set.  
 
