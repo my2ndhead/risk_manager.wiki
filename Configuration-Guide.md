@@ -9,7 +9,7 @@ _Risk Manager_ is built on top of Splunk's core alerting functionality, utilizin
 ### Risk Settings
 To define, which risk event should apply risk object scoring within _Risk Manager_ , select the item _Risk Settings_ under the _Settings_ menu.
 
-![Risk Settings](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/incident_settings.png)
+![Risk Settings](https://github.com/my2ndhead/risk_manager/blob/gh-pages/images/wiki/global_settings.png)
 
 ### Alert
 The name of the alert, that searches for risk events
