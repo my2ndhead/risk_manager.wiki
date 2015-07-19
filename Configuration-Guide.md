@@ -34,8 +34,10 @@ Note! If a alert returns more than one risk_object (e.g. rows) select per-result
 
 ![](https://github.com/simcen/alert_manager/blob/gh-pages/images/wiki/search_settings.png)
 
-# Configure Incident Settings
+# Configure Risk Settings
 By default, the table shows all alerts that are managed by _Risk Manager_ (indicated by the _key column). Depending on the App context drop-down selection, alerts that are readable by the logged in user's role, are displayed. Unmanaged alerts do not yet have a _key set.  
+
+![Risk Settings Screenshot](https://github.com/my2ndhead/risk_manager/blob/gh-pages/images/wiki/risk_settings.png)
 
 To configure an unmanaged alert to be managed, the App context where the alert resides in needs to be selected. All alerts in the app context will be displayed in the table. If there are alerts that, are superfluous, they can be deleted by right-clicking on the table and selecting _Remove row_.
 
