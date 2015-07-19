@@ -48,3 +48,8 @@ For more information about encrypting data and pre-requisites see XYZ and Exampl
 
 # Data Model
 _Risk Manager_ delivers its own datamodel `Risk Manager`. The data model objects can be directly accessed through the App's Pivot menu, by selection "All Risk Events"
+
+# Risk Score Tuner
+If for any reason the risk score has to be adjusted, then you can search for a risk_object and manually set a new risk score. This tuning action will be visible in all dashboards.
+
+![Risk Score Tuner Screenshot](https://github.com/my2ndhead/risk_manager/blob/gh-pages/images/wiki/risk_score_tuner.png)
